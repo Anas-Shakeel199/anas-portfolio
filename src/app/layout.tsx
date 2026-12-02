@@ -1,6 +1,12 @@
+import { CustomCursor } from "@/components/CustomCursor";
+import { SmoothScroll } from "@/components/SmoothScroll";
+import { RouteTransition } from "@/components/RouteTransition";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
+import { Footer } from "@/components/Footer";
+import { Navbar } from "@/components/Navbar";
+import { Preloader } from "@/components/Preloader";
 
 const spaceGrotesk = localFont({
   src: "../fonts/SpaceGrotesk.woff2",
@@ -54,7 +60,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-canvas font-sans text-text">{children}</body>
+      <body
+        suppressHydrationWarning
+        className="flex min-h-screen flex-col bg-canvas font-sans text-text"
+      >
+        <SmoothScroll />
+        <CustomCursor />
+        <Preloader />
+        <RouteTransition />
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }
