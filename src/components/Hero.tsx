@@ -307,14 +307,14 @@ export function Hero() {
                       aria-hidden="true"
                     />
                     <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl bg-surface-3 ring-2 ring-canvas">
-  <Image
-    src="/AnasShakeel.png"
-    alt="Anas Shakeel"
-    fill
-    sizes="80px"
-    className="object-cover object-[center_25%] scale-110"
-  />
-</div>
+                      <Image
+                        src="/AnasShakeel.png"
+                        alt="Anas Shakeel"
+                        fill
+                        sizes="80px"
+                        className="object-cover object-[center_25%] scale-110"
+                      />
+                    </div>
                   </div>
                   <div className="flex min-w-0 flex-col">
                     <div className="flex items-center gap-1.5">
